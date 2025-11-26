@@ -1,0 +1,18 @@
+.pollutant-details {
+  background-color: #f0f8ff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 300px;
+  margin-top: 20px;
+}
+
+.pollutant-details ul {
+  list-style: none;
+  padding: 0;
+}
+
+.pollutant-details li {
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+

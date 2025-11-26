@@ -1,0 +1,175 @@
+/* .dashboard {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #007acc;
+  color: white;
+  border-bottom: 2px solid #005f99;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.dashboard-nav button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.dashboard-nav button:hover {
+  color: #ffdd57;
+}
+
+
+ */
+
+
+/* Global styles */
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f5f7fa;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.dashboard {
+  width: 100vw;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Header */
+
+.dashboard-header {
+  position: relative;
+  z-index: 10;
+  width: 100vw;
+  max-width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #007acc;
+  color: white;
+  border-bottom: 2px solid #005f99;
+  margin: 0;
+}
+
+.dashboard-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 0;
+}
+
+.dashboard-nav button {
+  background: transparent;
+  border: none;
+  color: white;
+  font-size: 16px;
+  margin-left: 20px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.dashboard-nav button:hover {
+  color: #ffdd57;
+}
+
+/* Section title */
+.section-title {
+  font-size: 24px;
+  color: #444;
+  margin: 20px 0 10px;
+  text-align: left;
+  padding-left: 40px;
+}
+
+/* Grid for Overview tab: 3 cards per row */
+.overview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto 40px;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* Grid for Trends tab: 2 cards per row */
+.trends-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto 40px;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* Fallback row layout for other tabs */
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 24px;
+  margin-bottom: 40px;
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+/* Card styling */
+/* .card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+} */
+
+.card {
+  background-color: var(--card-bg);
+  color: var(--card-text);
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 20px;
+  width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+} 
+
+

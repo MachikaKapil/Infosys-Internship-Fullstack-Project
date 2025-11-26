@@ -1,0 +1,18 @@
+.aqi-prediction {
+  background-color: #fff3e6;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.aqi-prediction ul {
+  list-style: none;
+  padding: 0;
+}
+
+.aqi-prediction li {
+  margin: 10px 0;
+}
+

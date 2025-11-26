@@ -1,0 +1,24 @@
+.theme-toggle {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.theme-toggle button {
+  padding: 10px 20px;
+  background-color: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+body.dark {
+  background-color: #1e1e1e;
+  color: #000000;
+}
+
+body.light {
+  background-color: #ffffff;
+  color: #000000;
+}
+

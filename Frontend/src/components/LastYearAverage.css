@@ -1,0 +1,19 @@
+.last-year-average {
+  background-color: #e6f7ff;
+  padding: 20px;
+  border-radius: 10px;
+  width: 250px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.status.unhealthy {
+  color: red;
+  font-weight: bold;
+}
+
+.status.moderate {
+  color: orange;
+  font-weight: bold;
+}
+
